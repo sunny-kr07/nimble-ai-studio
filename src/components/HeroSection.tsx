@@ -107,19 +107,56 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
       <div className="relative z-10 mx-auto my-auto w-full max-w-7xl px-5 py-4 sm:px-8 lg:py-6">
         <div className="grid items-center gap-8 lg:grid-cols-12">
           {/* Left Editorial Column (Reserved for Headline, Copy & CTAs) */}
-          <div className="lg:col-span-7">
-            <motion.div
-              initial={prefersReducedMotion ? false : { opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.52, ease: [0.16, 1, 0.3, 1] }}
-              className="mb-3 sm:mb-4"
-            >
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-[#244B59]">
-                Nimble AI Studio
-              </span>
-            </motion.div>
+          <div className="relative lg:col-span-7">
+            {/* Mobile / Tablet Integrated Right-Side 3D Rings (< lg) */}
+            <div className="pointer-events-none absolute -right-6 top-1 z-0 select-none min-[375px]:-right-3 sm:right-0 sm:top-0 lg:hidden">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute bottom-2 left-1/2 h-8 w-[68%] -translate-x-1/2"
+              >
+                <div
+                  className="absolute inset-0 rounded-full blur-lg"
+                  style={{
+                    background:
+                      'radial-gradient(ellipse 68% 60% at 50% 50%, rgba(36, 75, 89, 0.2) 0%, rgba(8, 8, 8, 0.08) 52%, transparent 82%)',
+                  }}
+                />
+              </div>
 
-            <h1 className="font-display text-[clamp(2.35rem,8.8vw,3.6rem)] font-bold leading-[1.02] tracking-[-0.045em] text-[#080808] lg:text-[clamp(2.2rem,5.7vw,5.75rem)]">
+              <motion.div
+                style={{
+                  mixBlendMode: 'multiply',
+                  WebkitMaskImage:
+                    'radial-gradient(ellipse 72% 72% at 50% 50%, #000 50%, rgba(0,0,0,0.6) 72%, transparent 95%)',
+                  maskImage:
+                    'radial-gradient(ellipse 72% 72% at 50% 50%, #000 50%, rgba(0,0,0,0.6) 72%, transparent 95%)',
+                  ...(prefersReducedMotion
+                    ? {}
+                    : { opacity: visualOpacity, scale: visualScale }),
+                }}
+                className="relative h-[205px] w-[205px] min-[375px]:h-[235px] min-[375px]:w-[235px] sm:h-[310px] sm:w-[310px]"
+              >
+                <NimbleContinuumVideo
+                  mode="contained"
+                  src="/assets/newvis.mp4"
+                  className="h-full w-full"
+                />
+              </motion.div>
+            </div>
+
+            <div className="relative z-10">
+              <motion.div
+                initial={prefersReducedMotion ? false : { opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.52, ease: [0.16, 1, 0.3, 1] }}
+                className="mb-3 sm:mb-4"
+              >
+                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-[#244B59]">
+                  Nimble AI Studio
+                </span>
+              </motion.div>
+
+              <h1 className="max-w-[74%] font-display text-[clamp(2.15rem,8.2vw,3.5rem)] font-bold leading-[1.02] tracking-[-0.045em] text-[#080808] sm:max-w-[72%] lg:max-w-none lg:text-[clamp(2.2rem,5.7vw,5.75rem)]">
               <TextReveal as="span" immediate delay={0.04} className="block text-[#080808]">
                 Building
               </TextReveal>
@@ -185,49 +222,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
                 <span>Discover Our Products</span>
               </ActionButton>
             </motion.div>
-          </div>
-
-          {/* Mobile / Tablet Centered 3D Hero Stage (< lg) */}
-          <div className="pointer-events-none relative mt-2 select-none bg-[#F5F5F2] lg:hidden">
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute bottom-1 left-1/2 h-11 w-[70%] max-w-[260px] -translate-x-1/2"
-            >
-              <div
-                className="absolute inset-0 rounded-full blur-xl"
-                style={{
-                  background:
-                    'radial-gradient(ellipse 68% 60% at 50% 50%, rgba(36, 75, 89, 0.22) 0%, rgba(8, 8, 8, 0.1) 50%, transparent 80%)',
-                }}
-              />
-              <div
-                className="absolute inset-x-10 inset-y-2 rounded-full blur-md"
-                style={{
-                  background:
-                    'radial-gradient(ellipse 60% 58% at 50% 50%, rgba(8, 8, 8, 0.28) 0%, rgba(8, 8, 8, 0.08) 52%, transparent 82%)',
-                }}
-              />
             </div>
-
-            <motion.div
-              style={{
-                mixBlendMode: 'multiply',
-                WebkitMaskImage:
-                  'radial-gradient(ellipse 76% 76% at 50% 50%, #000 58%, rgba(0,0,0,0.72) 78%, transparent 98%)',
-                maskImage:
-                  'radial-gradient(ellipse 76% 76% at 50% 50%, #000 58%, rgba(0,0,0,0.72) 78%, transparent 98%)',
-                ...(prefersReducedMotion
-                  ? {}
-                  : { opacity: visualOpacity, scale: visualScale }),
-              }}
-              className="relative mx-auto h-[245px] w-full max-w-[330px] sm:h-[340px] sm:max-w-[460px]"
-            >
-              <NimbleContinuumVideo
-                mode="contained"
-                src="/assets/newvis.mp4"
-                className="h-full w-full"
-              />
-            </motion.div>
           </div>
         </div>
       </div>
