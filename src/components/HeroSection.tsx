@@ -213,11 +213,15 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
             <motion.div
               style={{
                 mixBlendMode: 'multiply',
+                WebkitMaskImage:
+                  'radial-gradient(ellipse 72% 70% at 50% 50%, #000 56%, transparent 96%)',
+                maskImage:
+                  'radial-gradient(ellipse 72% 70% at 50% 50%, #000 56%, transparent 96%)',
                 ...(prefersReducedMotion
                   ? {}
                   : { opacity: visualOpacity, scale: visualScale }),
               }}
-              className="relative mx-auto h-[235px] w-full pb-4 sm:h-[385px] sm:pb-6"
+              className="relative mx-auto h-[215px] w-full pb-2 sm:h-[385px] sm:pb-6"
             >
               <NimbleContinuumVideo
                 mode="contained"
@@ -230,8 +234,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
       </div>
 
       {/* Bottom Studio Strip with Subtle Scroll-Down Indicator */}
-      <div className="relative z-10 border-t border-[#080808]/8 bg-[#F5F5F2]/80">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8">
+      <div className="relative z-10 border-t border-[#080808]/8 bg-[#F5F5F2]/80 pb-[env(safe-area-inset-bottom)]">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-5 py-3 sm:gap-4 sm:px-8 sm:py-4">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-medium text-[#080808]/68">
             <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#244B59]">
               Two Divisions
