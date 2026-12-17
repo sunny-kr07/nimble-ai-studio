@@ -135,7 +135,7 @@ export const FaqsPage: React.FC = () => {
                       setOpenId(nextFirst.id);
                     }
                   }}
-                  className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
+                  className={`inline-flex min-h-[42px] items-center rounded-full px-4 py-2 text-xs font-semibold transition-colors sm:min-h-0 ${
                     active
                       ? 'bg-[#080808] text-[#F5F5F2]'
                       : 'border border-[#080808]/10 bg-white text-[#080808]/72 hover:border-[#244B59] hover:text-[#080808]'
@@ -198,7 +198,7 @@ export const FaqsPage: React.FC = () => {
                         transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
                         className="overflow-hidden"
                       >
-                        <div className="space-y-3 px-5 pb-5 pl-[3.75rem] text-sm leading-relaxed text-[#080808]/72 sm:px-6 sm:pb-6 sm:pl-[4.25rem]">
+                        <div className="space-y-3 px-5 pb-5 text-sm leading-relaxed text-[#080808]/72 sm:px-6 sm:pb-6 sm:pl-[4.25rem]">
                           {item.answer.map((paragraph, pIdx) => (
                             <p key={pIdx}>{paragraph}</p>
                           ))}
@@ -219,7 +219,7 @@ export const FaqsPage: React.FC = () => {
             <Link
               to="/contact"
               onClick={() => scrollToPageTop(true)}
-              className="mt-2 inline-flex items-center gap-2 border-b border-[#080808] pb-0.5 text-sm font-semibold text-[#080808] transition-colors hover:border-[#F16A24] hover:text-[#F16A24]"
+              className="mt-2 inline-flex min-h-[44px] items-center gap-2 border-b border-[#080808] pb-0.5 text-sm font-semibold text-[#080808] transition-colors hover:border-[#F16A24] hover:text-[#F16A24]"
             >
               <span>Contact Us</span>
               <ArrowRight className="h-3.5 w-3.5" />

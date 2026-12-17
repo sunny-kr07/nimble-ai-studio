@@ -34,7 +34,7 @@ const COMPACT_MODULES: Record<string, Array<[string, string]>> = {
 const ProductEditorialVisual: React.FC<{ product: ProductSpec }> = ({ product }) => {
   if (product.id === 'edupilot') {
     return (
-      <div className="relative flex h-full w-full flex-col justify-between overflow-hidden rounded-2xl border border-[#244B59]/45 bg-[#10252E] p-4 text-[#F5F5F2] shadow-[0_14px_30px_-18px_rgba(8,8,8,0.35)] xl:p-5">
+      <div className="relative flex h-full w-full flex-col justify-between overflow-hidden rounded-2xl border border-[#244B59]/45 bg-[#10252E] p-3.5 text-[#F5F5F2] shadow-[0_14px_30px_-18px_rgba(8,8,8,0.35)] sm:p-4 xl:p-5">
         <div className="relative z-10 flex items-center justify-between gap-2">
           <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-[#F5F5F2]/75 whitespace-nowrap">
             AI Ops Centre
@@ -45,8 +45,8 @@ const ProductEditorialVisual: React.FC<{ product: ProductSpec }> = ({ product })
           </span>
         </div>
 
-        <div className="relative z-10 my-auto space-y-2.5 py-3">
-          <div className="rounded-xl border border-white/[0.14] bg-white/[0.08] p-3.5 text-[#F5F5F2]">
+        <div className="relative z-10 my-auto space-y-2 py-2 sm:space-y-2.5 sm:py-3">
+          <div className="rounded-xl border border-white/[0.14] bg-white/[0.08] p-3 text-[#F5F5F2] sm:p-3.5">
             <div className="text-xs font-bold text-white">
               Fee &amp; Attendance Digest
             </div>
@@ -59,9 +59,9 @@ const ProductEditorialVisual: React.FC<{ product: ProductSpec }> = ({ product })
             {['Admissions', 'Attendance', 'Fees'].map((item) => (
               <div
                 key={item}
-                className="flex items-center justify-center rounded-lg border border-white/[0.12] bg-white/[0.06] px-1.5 py-2 text-center font-mono text-[9.5px] font-medium tracking-tight whitespace-nowrap text-white/90"
+                className="flex min-w-0 items-center justify-center rounded-lg border border-white/[0.12] bg-white/[0.06] px-1.5 py-2 text-center font-mono text-[9.5px] font-medium tracking-tight text-white/90"
               >
-                {item}
+                <span className="truncate">{item}</span>
               </div>
             ))}
           </div>
@@ -77,7 +77,7 @@ const ProductEditorialVisual: React.FC<{ product: ProductSpec }> = ({ product })
 
   if (product.id === 'creator-os') {
     return (
-      <div className="relative flex h-full w-full flex-col justify-between overflow-hidden rounded-2xl border border-[#244B59]/40 bg-[#0B0E11] p-4 text-[#F5F5F2] shadow-[0_14px_30px_-18px_rgba(8,8,8,0.4)] xl:p-5">
+      <div className="relative flex h-full w-full flex-col justify-between overflow-hidden rounded-2xl border border-[#244B59]/40 bg-[#0B0E11] p-3.5 text-[#F5F5F2] shadow-[0_14px_30px_-18px_rgba(8,8,8,0.4)] sm:p-4 xl:p-5">
         <div className="relative z-10 flex items-center justify-between gap-2">
           <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-[#F16A24] whitespace-nowrap">
             Deal → Campaign
@@ -85,8 +85,8 @@ const ProductEditorialVisual: React.FC<{ product: ProductSpec }> = ({ product })
           <CheckCircle2 className="h-4 w-4 shrink-0 text-[#F16A24]" />
         </div>
 
-        <div className="relative z-10 my-auto space-y-2.5 py-3">
-          <div className="rounded-xl border border-white/[0.14] bg-white/[0.07] p-3.5">
+        <div className="relative z-10 my-auto space-y-2 py-2 sm:space-y-2.5 sm:py-3">
+          <div className="rounded-xl border border-white/[0.14] bg-white/[0.07] p-3 sm:p-3.5">
             <div className="text-xs font-bold text-white">Brand Partnership</div>
             <p className="mt-1 text-[11px] leading-snug text-[#F5F5F2]/75">
               Brief converted into milestone &amp; invoice schedule.
@@ -97,10 +97,10 @@ const ProductEditorialVisual: React.FC<{ product: ProductSpec }> = ({ product })
           </div>
 
           <div className="grid grid-cols-2 gap-1.5">
-            <div className="rounded-lg border border-white/[0.12] bg-white/[0.06] px-2 py-2 text-center font-mono text-[9.5px] tracking-tight whitespace-nowrap text-[#F5F5F2]/90">
+            <div className="min-w-0 truncate rounded-lg border border-white/[0.12] bg-white/[0.06] px-2 py-2 text-center font-mono text-[9.5px] tracking-tight text-[#F5F5F2]/90">
               Voice Profile
             </div>
-            <div className="rounded-lg border border-white/[0.12] bg-white/[0.06] px-2 py-2 text-center font-mono text-[9.5px] tracking-tight whitespace-nowrap text-[#F5F5F2]/90">
+            <div className="min-w-0 truncate rounded-lg border border-white/[0.12] bg-white/[0.06] px-2 py-2 text-center font-mono text-[9.5px] tracking-tight text-[#F5F5F2]/90">
               Creator CRM
             </div>
           </div>
@@ -115,15 +115,15 @@ const ProductEditorialVisual: React.FC<{ product: ProductSpec }> = ({ product })
   }
 
   return (
-    <div className="relative flex h-full w-full flex-col justify-between overflow-hidden rounded-2xl border border-[#244B59]/40 bg-[#0E181D] p-4 text-[#F5F5F2] shadow-[0_14px_30px_-18px_rgba(8,8,8,0.35)] xl:p-5">
+    <div className="relative flex h-full w-full flex-col justify-between overflow-hidden rounded-2xl border border-[#244B59]/40 bg-[#0E181D] p-3.5 text-[#F5F5F2] shadow-[0_14px_30px_-18px_rgba(8,8,8,0.35)] sm:p-4 xl:p-5">
       <div className="relative z-10 flex items-center justify-between gap-2">
         <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-[#F5F5F2]/80 whitespace-nowrap">
           Role Diagnostics
         </span>
       </div>
 
-      <div className="relative z-10 my-auto py-3">
-        <div className="rounded-xl border border-white/[0.14] bg-white/[0.07] p-3.5">
+      <div className="relative z-10 my-auto py-2 sm:py-3">
+        <div className="rounded-xl border border-white/[0.14] bg-white/[0.07] p-3 sm:p-3.5">
           <div className="flex items-center justify-between gap-2 text-xs font-bold text-white">
             <span className="whitespace-nowrap">Resume vs. Role</span>
             <span className="font-mono text-[10px] font-semibold text-[#F16A24] whitespace-nowrap">
@@ -170,7 +170,7 @@ export const ProductsSection: React.FC<ProductsSectionProps> = ({
   return (
     <section
       id="products"
-      className="relative flex min-h-[100svh] scroll-mt-20 flex-col justify-center overflow-hidden border-t border-[#080808]/8 bg-[#F5F5F2] py-24 sm:py-28 lg:snap-start"
+      className="relative flex min-h-[100svh] scroll-mt-20 flex-col justify-center overflow-hidden border-t border-[#080808]/8 bg-[#F5F5F2] py-20 sm:py-28 lg:snap-start"
     >
       <div className="relative z-10 mx-auto w-full max-w-7xl px-5 sm:px-8">
         {/* Top Editorial Header Row */}
@@ -178,14 +178,14 @@ export const ProductsSection: React.FC<ProductsSectionProps> = ({
           <div className="max-w-3xl">
             <TextReveal
               as="h2"
-              className="font-display text-[clamp(2.65rem,4.8vw,4.5rem)] font-bold leading-[1.03] tracking-[-0.04em] text-[#080808]"
+              className="font-display text-[clamp(2.2rem,4.8vw,4.5rem)] font-bold leading-[1.03] tracking-[-0.04em] text-[#080808]"
               segments={[
                 { text: 'Our', className: 'text-[#080808]/38' },
                 { text: 'Products', className: 'text-[#080808]' },
               ]}
             />
             <EditorialReveal delay={0.12}>
-              <p className="mt-3 max-w-[38ch] font-display text-[clamp(1.65rem,2.6vw,2.4rem)] font-bold leading-[1.1] tracking-[-0.03em] text-[#080808]">
+              <p className="mt-3 max-w-[38ch] font-display text-[clamp(1.45rem,2.6vw,2.4rem)] font-bold leading-[1.1] tracking-[-0.03em] text-[#080808]">
                 Independent SaaS{' '}
                 <span className="text-[#080808]/42">platforms in</span>{' '}
                 <span className="text-[#F16A24]">active development.</span>
@@ -197,10 +197,10 @@ export const ProductsSection: React.FC<ProductsSectionProps> = ({
             <EditorialReveal delay={0.18} className="self-start md:self-auto">
               <Link
                 to="/products"
-                className="group inline-flex items-center gap-3 font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#080808] transition-colors hover:text-[#F16A24]"
+                className="group inline-flex min-h-[44px] items-center gap-3 py-1 font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#080808] transition-colors hover:text-[#F16A24]"
               >
                 <span>Explore Portfolio</span>
-                <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#080808]/10 bg-white/75 text-[#080808] backdrop-blur-md transition-all duration-200 group-hover:border-[#F16A24] group-hover:bg-[#F16A24] group-hover:text-white">
+                <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#080808]/10 bg-white/75 text-[#080808] backdrop-blur-md transition-all duration-200 group-hover:border-[#F16A24] group-hover:bg-[#F16A24] group-hover:text-white sm:h-9 sm:w-9">
                   <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </span>
               </Link>
@@ -350,18 +350,18 @@ export const ProductsSection: React.FC<ProductsSectionProps> = ({
         </div>
 
         {/* Tablet & Mobile Clean Frosted Glass Stack (< lg) */}
-        <div className="mt-8 grid gap-5 lg:hidden">
+        <div className="mt-8 grid gap-4 sm:gap-5 lg:hidden">
           {PRODUCTS.map((product) => (
             <div
               key={product.id}
-              className="relative grid gap-5 overflow-hidden rounded-[1.75rem] border border-[#080808]/[0.07] bg-white/68 p-6 shadow-[0_18px_40px_-28px_rgba(36,75,89,0.2)] backdrop-blur-2xl backdrop-saturate-150 sm:grid-cols-12 sm:items-center sm:p-7"
+              className="relative grid gap-4 overflow-hidden rounded-[1.5rem] border border-[#080808]/[0.07] bg-white/68 p-5 shadow-[0_18px_40px_-28px_rgba(36,75,89,0.2)] backdrop-blur-2xl backdrop-saturate-150 sm:grid-cols-12 sm:items-center sm:gap-5 sm:rounded-[1.75rem] sm:p-7"
             >
               <div className="flex flex-col justify-between sm:col-span-7">
                 <div>
                   <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#244B59]">
                     {product.statusLabel}
                   </span>
-                  <h3 className="mt-2 font-display text-2xl font-bold tracking-[-0.03em] text-[#080808] sm:text-3xl">
+                  <h3 className="mt-1.5 font-display text-2xl font-bold tracking-[-0.03em] text-[#080808] sm:mt-2 sm:text-3xl">
                     {product.name}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-[#080808]/72">
@@ -369,10 +369,10 @@ export const ProductsSection: React.FC<ProductsSectionProps> = ({
                   </p>
                 </div>
 
-                <div className="mt-6">
+                <div className="mt-5 sm:mt-6">
                   <Link
                     to={`/products/${product.slug}`}
-                    className="group/btn inline-flex items-center gap-3 rounded-full bg-[#080808] py-1.5 pl-5 pr-1.5 text-[12.5px] font-semibold text-white shadow-sm transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 hover:bg-[#F16A24] active:scale-[0.98]"
+                    className="group/btn inline-flex min-h-[44px] items-center gap-3 rounded-full bg-[#080808] py-2 pl-5 pr-2 text-[13px] font-semibold text-white shadow-sm transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 hover:bg-[#F16A24] active:scale-[0.98]"
                   >
                     <span>View Product</span>
                     <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#F16A24] text-white transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/btn:translate-x-0.5 group-hover/btn:bg-white group-hover/btn:text-[#F16A24]">
@@ -382,7 +382,7 @@ export const ProductsSection: React.FC<ProductsSectionProps> = ({
                 </div>
               </div>
 
-              <div className="sm:col-span-5 sm:h-[260px]">
+              <div className="min-h-[190px] sm:col-span-5 sm:h-[260px]">
                 <ProductEditorialVisual product={product} />
               </div>
             </div>

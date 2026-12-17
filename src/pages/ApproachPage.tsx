@@ -57,7 +57,7 @@ export const ApproachPage: React.FC = () => {
             </span>
           </EditorialReveal>
           <EditorialReveal immediate delay={0.07} y={18}>
-            <h1 className="mt-6 font-display text-[clamp(2.85rem,5.8vw,5.4rem)] font-bold leading-[1.03] tracking-[-0.045em] text-white">
+            <h1 className="mt-6 font-display text-[clamp(2.25rem,5.8vw,5.4rem)] font-bold leading-[1.03] tracking-[-0.045em] text-white">
               Deterministic reliability{' '}
               <span className="text-[#F5F5F2]/48">paired with</span>{' '}
               <span className="text-[#F16A24]">bounded intelligence.</span>

@@ -290,7 +290,7 @@ export const Navbar: React.FC = () => {
                 scrollToPageTop(false);
               }
             }}
-            className="relative flex shrink-0 items-center rounded-full pl-1.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24]"
+            className="relative flex min-h-[40px] shrink-0 items-center rounded-full pl-1.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24]"
             aria-label="Nimble AI Studio Home"
           >
             <img
@@ -411,7 +411,7 @@ export const Navbar: React.FC = () => {
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-expanded={mobileOpen}
           aria-controls="mobile-nav-drawer"
-          className={`relative z-10 inline-flex h-9 w-9 items-center justify-center rounded-full border backdrop-blur-xl md:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24] ${
+          className={`relative z-10 inline-flex h-11 w-11 items-center justify-center rounded-full border backdrop-blur-xl md:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24] ${
             overDark
               ? 'border-white/[0.12] bg-white/[0.08] text-white'
               : 'border-white/70 bg-white/50 text-[#080808]'

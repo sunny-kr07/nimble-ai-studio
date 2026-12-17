@@ -82,13 +82,13 @@ export const Footer: React.FC = () => {
                   <div className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#F5F5F2]/40">
                     Studio
                   </div>
-                  <ul className="mt-4 space-y-3 text-sm font-medium text-[#F5F5F2]/75">
+                  <ul className="mt-3 space-y-1.5 text-sm font-medium text-[#F5F5F2]/75 sm:mt-4 sm:space-y-3">
                     {STUDIO_LINKS.map((item) => (
                       <li key={item.to}>
                         <Link
                           to={item.to}
                           onClick={() => scrollToPageTop(true)}
-                          className="transition-colors duration-200 hover:text-white"
+                          className="inline-block py-1 transition-colors duration-200 hover:text-white sm:py-0"
                         >
                           {item.label}
                         </Link>
@@ -102,12 +102,12 @@ export const Footer: React.FC = () => {
                   <div className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#F5F5F2]/40">
                     Products
                   </div>
-                  <ul className="mt-4 space-y-3 text-sm font-medium text-[#F5F5F2]/75">
+                  <ul className="mt-3 space-y-1.5 text-sm font-medium text-[#F5F5F2]/75 sm:mt-4 sm:space-y-3">
                     <li>
                       <Link
                         to="/products"
                         onClick={() => scrollToPageTop(true)}
-                        className="transition-colors duration-200 hover:text-white"
+                        className="inline-block py-1 transition-colors duration-200 hover:text-white sm:py-0"
                       >
                         All Products
                       </Link>
@@ -117,7 +117,7 @@ export const Footer: React.FC = () => {
                         <Link
                           to={`/products/${product.slug}`}
                           onClick={() => scrollToPageTop(true)}
-                          className="transition-colors duration-200 hover:text-white"
+                          className="inline-block py-1 transition-colors duration-200 hover:text-white sm:py-0"
                         >
                           {product.name}
                         </Link>
@@ -131,14 +131,14 @@ export const Footer: React.FC = () => {
                   <div className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#F5F5F2]/40">
                     Connect
                   </div>
-                  <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2.5 text-sm font-medium text-[#F5F5F2]/75 sm:block sm:space-y-3">
+                  <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-sm font-medium text-[#F5F5F2]/75 sm:mt-4 sm:block sm:space-y-3">
                     {CONNECT_LINKS.map((item) => (
                       <li key={item.label}>
                         <a
                           href={item.href}
                           target="_blank"
                           rel="noreferrer"
-                          className="transition-colors duration-200 hover:text-white"
+                          className="inline-block py-1 transition-colors duration-200 hover:text-white sm:py-0"
                         >
                           {item.label}
                         </a>

@@ -69,7 +69,7 @@ export const ProductDetailPage: React.FC = () => {
         <div className="relative mx-auto my-auto w-full max-w-7xl px-5 py-8 sm:px-8 lg:py-12">
           <Link
             to="/products"
-            className={`inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-medium transition-colors ${
+            className={`inline-flex min-h-[44px] items-center gap-2 rounded-full border px-4 py-2 text-xs font-medium transition-colors sm:min-h-0 sm:py-1.5 ${
               isLightHero
                 ? 'border-[#080808]/12 bg-white text-[#080808] hover:border-[#244B59]'
                 : 'border-white/[0.08] bg-white/[0.08] text-[#F5F5F2] hover:bg-white/[0.14]'
@@ -96,7 +96,7 @@ export const ProductDetailPage: React.FC = () => {
               </div>
 
               <h1
-                className={`mt-5 font-display text-[clamp(2.35rem,4.8vw,4.5rem)] font-extrabold leading-[1.04] tracking-[-0.04em] ${
+                className={`mt-5 font-display text-[clamp(2.15rem,4.8vw,4.5rem)] font-extrabold leading-[1.04] tracking-[-0.04em] ${
                   isLightHero ? 'text-[#080808]' : 'text-white'
                 }`}
               >
@@ -207,7 +207,7 @@ export const ProductDetailPage: React.FC = () => {
                     key={step.label}
                     type="button"
                     onClick={() => setActiveDemoIdx(i)}
-                    className={`rounded-full border px-3.5 py-1.5 font-mono text-[11px] font-semibold transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24] ${
+                    className={`inline-flex min-h-[40px] items-center rounded-full border px-3.5 py-2 font-mono text-[11px] font-semibold transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24] sm:min-h-0 sm:py-1.5 ${
                       isSelected
                         ? 'border-[#F16A24] bg-[#F16A24] text-white shadow-glowOrange'
                         : 'border-white/[0.08] bg-white/[0.04] text-[#F5F5F2]/75 hover:border-white/[0.18] hover:text-white'

@@ -303,7 +303,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
               as={isPageHero ? 'h1' : 'h2'}
               immediate={isPageHero}
               delay={0.04}
-              className="mt-3 font-display text-[clamp(2.75rem,5.2vw,4.95rem)] font-bold leading-[1.03] tracking-[-0.04em] text-[#080808]"
+              className="mt-3 font-display text-[clamp(2.25rem,5.2vw,4.95rem)] font-bold leading-[1.03] tracking-[-0.04em] text-[#080808]"
               segments={[
                 { text: 'Contact', className: 'text-[#080808]' },
                 { text: 'Nimble.', className: 'text-[#F16A24]' },
@@ -311,7 +311,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
             />
 
             <EditorialReveal delay={0.14} immediate={isPageHero}>
-              <p className="mt-4 max-w-[32ch] font-display text-[clamp(1.5rem,2.3vw,2.1rem)] font-bold leading-[1.14] tracking-[-0.03em] text-[#080808]">
+              <p className="mt-3.5 max-w-[32ch] font-display text-[clamp(1.35rem,2.3vw,2.1rem)] font-bold leading-[1.14] tracking-[-0.03em] text-[#080808] sm:mt-4">
                 Share what you are automating,{' '}
                 <span className="text-[#080808]/42">building, or</span>{' '}
                 <span className="text-[#244B59]">exploring.</span>
@@ -408,7 +408,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                       boxShadow:
                         'inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 12px 26px -10px rgba(8, 8, 8, 0.24)',
                     }}
-                    className="mt-2 flex w-full items-center justify-between gap-3 rounded-full border border-white/[0.08] px-3 py-2 text-left transition-all duration-200 hover:border-[#F16A24]/45 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24]"
+                    className="mt-2 flex min-h-[48px] w-full items-center justify-between gap-3 rounded-full border border-white/[0.08] px-3 py-2 text-left transition-all duration-200 hover:border-[#F16A24]/45 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24]"
                   >
                     <div className="flex min-w-0 items-center gap-3">
                       <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/[0.08] bg-white/[0.08] text-[#F16A24]">
@@ -540,7 +540,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         if (error) setError('');
                       }}
                       placeholder="Aarav"
-                      className="mt-1 w-full border-b border-[#080808]/20 bg-transparent py-2 text-sm font-medium text-[#080808] placeholder:text-[#080808]/35 transition-colors focus:border-[#F16A24] focus:outline-none"
+                      className="mt-1 min-h-[44px] w-full border-b border-[#080808]/20 bg-transparent py-2.5 text-sm font-medium text-[#080808] placeholder:text-[#080808]/35 transition-colors focus:border-[#F16A24] focus:outline-none"
                     />
                   </div>
 
@@ -562,7 +562,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         if (error) setError('');
                       }}
                       placeholder="Mehta"
-                      className="mt-1 w-full border-b border-[#080808]/20 bg-transparent py-2 text-sm font-medium text-[#080808] placeholder:text-[#080808]/35 transition-colors focus:border-[#F16A24] focus:outline-none"
+                      className="mt-1 min-h-[44px] w-full border-b border-[#080808]/20 bg-transparent py-2.5 text-sm font-medium text-[#080808] placeholder:text-[#080808]/35 transition-colors focus:border-[#F16A24] focus:outline-none"
                     />
                   </div>
                 </div>
@@ -589,7 +589,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         if (error) setError('');
                       }}
                       placeholder="aarav@company.com"
-                      className={`mt-1 w-full border-b bg-transparent py-2 text-sm font-medium text-[#080808] placeholder:text-[#080808]/35 transition-colors focus:outline-none ${
+                      className={`mt-1 min-h-[44px] w-full border-b bg-transparent py-2.5 text-sm font-medium text-[#080808] placeholder:text-[#080808]/35 transition-colors focus:outline-none ${
                         emailHasError
                           ? 'border-[#d9381e] focus:border-[#d9381e]'
                           : 'border-[#080808]/20 focus:border-[#F16A24]'
@@ -626,7 +626,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         if (error) setError('');
                       }}
                       placeholder="98765 43210"
-                      className={`mt-1 w-full border-b bg-transparent py-2 text-sm font-medium text-[#080808] placeholder:text-[#080808]/35 transition-colors focus:outline-none ${
+                      className={`mt-1 min-h-[44px] w-full border-b bg-transparent py-2.5 text-sm font-medium text-[#080808] placeholder:text-[#080808]/35 transition-colors focus:outline-none ${
                         phoneHasError
                           ? 'border-[#d9381e] focus:border-[#d9381e]'
                           : 'border-[#080808]/20 focus:border-[#F16A24]'
@@ -657,7 +657,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                     value={company}
                     onChange={(e) => setCompany(e.target.value)}
                     placeholder="Acme Corp or @handle"
-                    className="mt-1 w-full border-b border-[#080808]/20 bg-transparent py-2 text-sm font-medium text-[#080808] placeholder:text-[#080808]/35 transition-colors focus:border-[#F16A24] focus:outline-none"
+                    className="mt-1 min-h-[44px] w-full border-b border-[#080808]/20 bg-transparent py-2.5 text-sm font-medium text-[#080808] placeholder:text-[#080808]/35 transition-colors focus:border-[#F16A24] focus:outline-none"
                   />
                 </div>
 
@@ -749,7 +749,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
               />
 
               {/* Sculpted Molded Container */}
-              <div className="relative h-[430px] w-full sm:h-[450px]">
+              <div className="relative h-[400px] w-full sm:h-[450px]">
                 {/* Main Translucent Smoked Frosted Glass Card */}
                 <div
                   style={{
@@ -758,7 +758,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                     background:
                       'linear-gradient(148deg, rgba(17, 29, 36, 0.84) 0%, rgba(10, 17, 22, 0.9) 55%, rgba(8, 12, 16, 0.94) 100%)',
                   }}
-                  className="relative flex h-full w-full flex-col justify-between p-8 text-[#F5F5F2] backdrop-blur-2xl backdrop-saturate-[165%] sm:p-9"
+                  className="relative flex h-full w-full flex-col justify-between p-6 text-[#F5F5F2] backdrop-blur-2xl backdrop-saturate-[165%] sm:p-9"
                 >
                   {/* Crisp Specular Hairline Contour Tracing Exact Molded Glass Silhouette */}
                   <svg
@@ -809,10 +809,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         <Mail className="h-3.5 w-3.5 text-[#F16A24]" />
                         <span>Direct Line</span>
                       </div>
-                      <div className="mt-2 flex flex-wrap items-center gap-2.5">
+                      <div className="mt-1.5 flex flex-wrap items-center gap-2 sm:mt-2 sm:gap-2.5">
                         <a
                           href="mailto:nimbleaistudio@gmail.com"
-                          className="font-display text-lg font-bold tracking-tight text-white transition-colors hover:text-[#F16A24] sm:text-xl"
+                          className="inline-flex min-h-[40px] items-center font-display text-base font-bold tracking-tight text-white transition-colors hover:text-[#F16A24] sm:min-h-0 sm:text-xl"
                         >
                           nimbleaistudio@gmail.com
                         </a>
@@ -820,7 +820,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                           type="button"
                           onClick={handleCopyEmail}
                           aria-label="Copy email address"
-                          className="inline-flex items-center gap-1 rounded-full border border-white/[0.08] bg-white/[0.06] px-2.5 py-0.5 font-mono text-[10px] font-medium text-[#F5F5F2]/75 transition-colors hover:border-[#F16A24]/50 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24]"
+                          className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-white/[0.08] bg-white/[0.06] px-3.5 py-1.5 font-mono text-[10px] font-medium text-[#F5F5F2]/75 transition-colors hover:border-[#F16A24]/50 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24] sm:min-h-0 sm:px-2.5 sm:py-0.5"
                         >
                           {copiedEmail ? (
                             <>
@@ -861,7 +861,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                   </div>
 
                   {/* Bottom Left Social Dock (Cleanly Cleared of Bottom-Right Cutout) */}
-                  <div className="relative flex w-[42%] items-center gap-2.5 pt-2">
+                  <div className="relative flex w-[48%] items-center gap-1.5 pt-2 sm:w-[42%] sm:gap-2.5">
                     {SOCIAL_LINKS.map((soc) => {
                       const Icon = soc.icon;
                       return (
@@ -871,7 +871,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={soc.label}
-                          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/[0.08] bg-white/[0.06] text-[#F5F5F2]/80 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#F16A24]/60 hover:bg-[#F16A24] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24]"
+                          className="flex h-[42px] w-[42px] shrink-0 items-center justify-center rounded-full border border-white/[0.08] bg-white/[0.06] text-[#F5F5F2]/80 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#F16A24]/60 hover:bg-[#F16A24] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24] sm:h-9 sm:w-9"
                         >
                           <Icon className="h-3.5 w-3.5" />
                         </a>

@@ -21,14 +21,14 @@ export const InsightsSection: React.FC = () => {
           <div className="max-w-3xl">
             <TextReveal
               as="h2"
-              className="font-display text-[clamp(2.65rem,4.8vw,4.5rem)] font-bold leading-[1.03] tracking-[-0.04em] text-[#080808]"
+              className="font-display text-[clamp(2.25rem,4.8vw,4.5rem)] font-bold leading-[1.03] tracking-[-0.04em] text-[#080808]"
               segments={[
                 { text: 'Studio', className: 'text-[#080808]/38' },
                 { text: 'Insights', className: 'text-[#080808]' },
               ]}
             />
             <EditorialReveal delay={0.12}>
-              <p className="mt-3 max-w-[38ch] font-display text-[clamp(1.65rem,2.6vw,2.4rem)] font-bold leading-[1.1] tracking-[-0.03em] text-[#080808]">
+              <p className="mt-3 max-w-[38ch] font-display text-[clamp(1.45rem,2.6vw,2.4rem)] font-bold leading-[1.1] tracking-[-0.03em] text-[#080808]">
                 Engineering notes,{' '}
                 <span className="text-[#080808]/42">blueprints,</span>{' '}
                 <span className="text-[#244B59]">and AI research.</span>
@@ -40,10 +40,10 @@ export const InsightsSection: React.FC = () => {
             <Link
               to="/insights"
               onClick={() => scrollToPageTop(true)}
-              className="group inline-flex items-center gap-3 font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#080808] transition-colors hover:text-[#F16A24]"
+              className="group inline-flex min-h-[44px] items-center gap-3 py-1 font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#080808] transition-colors hover:text-[#F16A24]"
             >
               <span>Explore All Insights</span>
-              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#080808]/10 bg-white text-[#080808] transition-all duration-200 group-hover:border-[#F16A24] group-hover:bg-[#F16A24] group-hover:text-white">
+              <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#080808]/10 bg-white text-[#080808] transition-all duration-200 group-hover:border-[#F16A24] group-hover:bg-[#F16A24] group-hover:text-white sm:h-9 sm:w-9">
                 <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </span>
             </Link>

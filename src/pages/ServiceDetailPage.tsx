@@ -61,7 +61,7 @@ export const ServiceDetailPage: React.FC = () => {
               <span className="rounded-full bg-[#F16A24] px-3.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-white">
                 {service.tag}
               </span>
-              <h1 className="mt-5 font-display text-[clamp(2.35rem,4.7vw,4.35rem)] font-extrabold leading-[1.04] tracking-[-0.04em] text-white">
+              <h1 className="mt-5 font-display text-[clamp(2.15rem,4.7vw,4.35rem)] font-extrabold leading-[1.04] tracking-[-0.04em] text-white">
                 {service.title}
               </h1>
               <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#F5F5F2]/85 sm:text-lg">

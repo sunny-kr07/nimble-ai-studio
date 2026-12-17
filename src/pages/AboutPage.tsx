@@ -144,7 +144,7 @@ export const AboutPage: React.FC = () => {
             </span>
           </EditorialReveal>
           <EditorialReveal immediate delay={0.07} y={18}>
-            <h1 className="mt-6 font-display text-[clamp(2.85rem,5.8vw,5.4rem)] font-bold leading-[1.03] tracking-[-0.045em] text-[#080808]">
+            <h1 className="mt-6 font-display text-[clamp(2.25rem,5.8vw,5.4rem)] font-bold leading-[1.03] tracking-[-0.045em] text-[#080808]">
               Intelligent products{' '}
               <span className="text-[#244B59]">and practical AI systems</span>{' '}
               <span className="text-[#080808]/45">under one roof.</span>

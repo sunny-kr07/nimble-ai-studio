@@ -107,14 +107,14 @@ export const InsightsPage: React.FC = () => {
       <section className="mx-auto max-w-7xl px-5 pt-12 sm:px-8">
 
         {/* Search & Category Controls */}
-        <div className="mt-14 flex flex-col justify-between gap-4 md:flex-row md:items-center">
+        <div className="mt-10 flex flex-col justify-between gap-4 sm:mt-14 md:flex-row md:items-center">
           <div className="flex flex-wrap gap-2">
             {CATEGORIES.map((cat) => (
               <button
                 key={cat}
                 type="button"
                 onClick={() => setFilter(cat)}
-                className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
+                className={`inline-flex min-h-[42px] items-center rounded-full px-4 py-2 text-xs font-semibold transition-colors sm:min-h-0 ${
                   filter === cat
                     ? 'bg-[#080808] text-[#F5F5F2]'
                     : 'border border-[#080808]/12 bg-white text-[#080808]/75 hover:border-[#244B59]'
@@ -133,7 +133,7 @@ export const InsightsPage: React.FC = () => {
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search articles or tags..."
               aria-label="Search insights"
-              className="w-full rounded-full border border-[#080808]/12 bg-white py-2.5 pl-10 pr-4 text-xs text-[#080808] placeholder:text-[#080808]/40 focus:border-[#244B59] focus:outline-none"
+              className="min-h-[44px] w-full rounded-full border border-[#080808]/12 bg-white py-2.5 pl-10 pr-4 text-xs text-[#080808] placeholder:text-[#080808]/40 focus:border-[#244B59] focus:outline-none sm:min-h-0"
             />
           </div>
         </div>
@@ -183,7 +183,7 @@ export const InsightsPage: React.FC = () => {
                   </div>
                   <Link
                     to={`/insights/${article.slug}`}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#F16A24] hover:text-[#244B59]"
+                    className="inline-flex min-h-[44px] items-center gap-1.5 py-2 text-xs font-semibold text-[#F16A24] hover:text-[#244B59] sm:min-h-0 sm:py-0"
                   >
                     <span>Read Article</span>
                     <ArrowUpRight className="h-3.5 w-3.5" />

@@ -28,14 +28,14 @@ export const AboutSection: React.FC = () => {
   return (
     <section
       id="about"
-      className="relative flex min-h-[100svh] scroll-mt-20 flex-col justify-center overflow-hidden bg-white py-28 sm:py-32 lg:snap-start"
+      className="relative flex min-h-[100svh] scroll-mt-20 flex-col justify-center overflow-hidden bg-white py-20 sm:py-28 lg:py-32 lg:snap-start"
     >
       <div className="relative mx-auto w-full max-w-7xl px-5 sm:px-8">
         {/* Top Monumental Editorial Statement */}
         <div className="max-w-5xl">
           <TextReveal
             as="h2"
-            className="font-display text-[clamp(2.75rem,5.5vw,5.25rem)] font-bold leading-[1.03] tracking-[-0.04em] text-[#080808]"
+            className="font-display text-[clamp(2.25rem,5.5vw,5.25rem)] font-bold leading-[1.04] tracking-[-0.04em] text-[#080808]"
             segments={[
               { text: 'About', className: 'text-[#080808]' },
               { text: 'Nimble', className: 'text-[#244B59]' },
@@ -43,7 +43,7 @@ export const AboutSection: React.FC = () => {
           />
 
           <EditorialReveal delay={0.14}>
-            <p className="mt-5 max-w-[36ch] font-display text-[clamp(1.85rem,3.3vw,3.1rem)] font-bold leading-[1.08] tracking-[-0.035em] text-[#080808]">
+            <p className="mt-4 max-w-[36ch] font-display text-[clamp(1.45rem,3.3vw,3.1rem)] font-bold leading-[1.1] tracking-[-0.035em] text-[#080808] sm:mt-5">
               Software systems designed around{' '}
               <span className="text-[#F16A24]">clarity</span>{' '}
               <span className="text-[#080808]/42">and execution.</span>
@@ -85,7 +85,7 @@ export const AboutSection: React.FC = () => {
             <div className="mt-8">
               <Link
                 to="/about"
-                className="group inline-flex items-center gap-2 border-b border-[#080808]/25 pb-1 text-sm font-semibold text-[#080808] transition-colors hover:border-[#F16A24] hover:text-[#F16A24]"
+                className="group inline-flex min-h-[44px] items-center gap-2 border-b border-[#080808]/25 py-2 text-sm font-semibold text-[#080808] transition-colors hover:border-[#F16A24] hover:text-[#F16A24]"
               >
                 <span>Company Story &amp; Architecture</span>
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />

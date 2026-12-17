@@ -61,14 +61,14 @@ export const ContactPage: React.FC = () => {
             <div className="flex flex-wrap gap-5 text-xs font-semibold text-[#244B59]">
               <Link
                 to="/solutions"
-                className="inline-flex items-center gap-1 transition-colors hover:text-[#F16A24]"
+                className="inline-flex min-h-[44px] items-center gap-1 py-2 transition-colors hover:text-[#F16A24] sm:min-h-0 sm:py-0"
               >
                 <span>Explore Solutions</span>
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 to="/products"
-                className="inline-flex items-center gap-1 transition-colors hover:text-[#F16A24]"
+                className="inline-flex min-h-[44px] items-center gap-1 py-2 transition-colors hover:text-[#F16A24] sm:min-h-0 sm:py-0"
               >
                 <span>Explore Products</span>
                 <ArrowRight className="h-3.5 w-3.5" />

@@ -87,15 +87,15 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
   return (
     <section
       id="solutions"
-      className="relative scroll-mt-20 border-t border-[#080808]/8 bg-[#F5F5F2] py-24 sm:py-28 lg:py-32 lg:snap-start"
+      className="relative scroll-mt-20 border-t border-[#080808]/8 bg-[#F5F5F2] py-20 sm:py-28 lg:py-32 lg:snap-start"
     >
       <div className="mx-auto w-full max-w-7xl px-5 sm:px-8">
-        <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-start lg:gap-12">
           {/* Left Sticky Storytelling Heading Column */}
           <div className="lg:sticky lg:top-28 lg:col-span-5 [transform:translate3d(0,0,0)]">
             <TextReveal
               as="h2"
-              className="font-display text-[clamp(2.75rem,5vw,4.75rem)] font-bold leading-[1.03] tracking-[-0.04em] text-[#080808]"
+              className="font-display text-[clamp(2.25rem,5vw,4.75rem)] font-bold leading-[1.04] tracking-[-0.04em] text-[#080808]"
               segments={[
                 { text: 'AI', className: 'text-[#F16A24]' },
                 { text: 'Solutions', className: 'text-[#080808]' },
@@ -103,7 +103,7 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
             />
 
             <EditorialReveal delay={0.12}>
-              <p className="mt-5 max-w-[28ch] font-display text-[clamp(1.75rem,2.85vw,2.65rem)] font-bold leading-[1.08] tracking-[-0.035em] text-[#080808]">
+              <p className="mt-4 max-w-[28ch] font-display text-[clamp(1.45rem,2.85vw,2.65rem)] font-bold leading-[1.1] tracking-[-0.035em] text-[#080808] sm:mt-5">
                 Practical AI systems{' '}
                 <span className="text-[#080808]/42">built around</span>{' '}
                 <span className="text-[#244B59]">real work.</span>
@@ -159,7 +159,7 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
               {!hideExploreAllLink && (
                 <Link
                   to="/solutions"
-                  className="text-sm font-semibold text-[#244B59] transition-colors hover:text-[#F16A24]"
+                  className="inline-flex min-h-[44px] items-center py-2 text-sm font-semibold text-[#244B59] transition-colors hover:text-[#F16A24]"
                 >
                   Explore All Solutions →
                 </Link>

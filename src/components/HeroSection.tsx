@@ -119,7 +119,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
               </span>
             </motion.div>
 
-            <h1 className="font-display text-[clamp(2.85rem,5.7vw,5.75rem)] font-bold leading-[1.01] tracking-[-0.045em] text-[#080808]">
+            <h1 className="font-display text-[clamp(2.2rem,5.7vw,5.75rem)] font-bold leading-[1.02] tracking-[-0.045em] text-[#080808]">
               <TextReveal as="span" immediate delay={0.04} className="block text-[#080808]">
                 Building
               </TextReveal>
@@ -153,7 +153,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
               initial={prefersReducedMotion ? false : { opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.62, delay: 0.28, ease: [0.16, 1, 0.3, 1] }}
-              className="mt-5 max-w-[42ch] text-lg leading-[1.45] text-[#080808] sm:text-[1.35rem]"
+              className="mt-4 max-w-[42ch] text-base leading-[1.48] text-[#080808] sm:mt-5 sm:text-[1.35rem]"
             >
               Independent SaaS products and tailored AI workflows{' '}
               <span className="text-[#080808]/50">
@@ -166,12 +166,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
               initial={prefersReducedMotion ? false : { opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.62, delay: 0.34, ease: [0.16, 1, 0.3, 1] }}
-              className="mt-7 flex flex-wrap items-center gap-4"
+              className="mt-5 flex flex-col gap-3 sm:mt-7 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4"
             >
               <ActionButton
                 variant="primary"
                 onClick={() => onNavigateSection('solutions')}
-                className="!px-7 !py-4"
+                className="w-full !px-6 !py-3.5 sm:w-auto sm:!px-7 sm:!py-4"
               >
                 <span>Explore Our Solutions</span>
                 <ArrowRight className="h-4 w-4" />
@@ -180,7 +180,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
               <ActionButton
                 variant="outline"
                 onClick={() => onNavigateSection('products')}
-                className="!px-7 !py-4"
+                className="w-full !px-6 !py-3.5 sm:w-auto sm:!px-7 sm:!py-4"
               >
                 <span>Discover Our Products</span>
               </ActionButton>
@@ -217,7 +217,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
                   ? {}
                   : { opacity: visualOpacity, scale: visualScale }),
               }}
-              className="relative mx-auto h-[275px] w-full pb-5 sm:h-[385px] sm:pb-6"
+              className="relative mx-auto h-[235px] w-full pb-4 sm:h-[385px] sm:pb-6"
             >
               <NimbleContinuumVideo
                 mode="contained"
@@ -246,7 +246,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
             type="button"
             style={prefersReducedMotion ? undefined : { opacity: indicatorOpacity }}
             onClick={() => onNavigateSection('about')}
-            className="group inline-flex items-center gap-2 font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#244B59] transition-colors hover:text-[#F16A24] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24]"
+            className="group inline-flex min-h-[44px] items-center gap-2 py-2 font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#244B59] transition-colors hover:text-[#F16A24] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24]"
           >
             <span>Scroll to explore</span>
             <ArrowDown className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-y-0.5" />

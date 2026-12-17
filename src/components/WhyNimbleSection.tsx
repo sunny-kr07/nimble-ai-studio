@@ -53,15 +53,15 @@ export const WhyNimbleSection: React.FC = () => {
     <section
       ref={sectionRef}
       id="why-nimble"
-      className="relative flex min-h-[100svh] scroll-mt-20 flex-col justify-center overflow-hidden bg-[#F5F5F2] py-24 sm:py-28 lg:snap-start"
+      className="relative flex min-h-[100svh] scroll-mt-20 flex-col justify-center overflow-hidden bg-[#F5F5F2] py-20 sm:py-28 lg:snap-start"
     >
       <div className="mx-auto w-full max-w-7xl px-5 sm:px-8">
-        <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
           {/* Left Bold Typography + Polished 3D Ribbon Sculpture Card */}
           <div className="lg:col-span-5">
             <TextReveal
               as="h2"
-              className="font-display text-[clamp(2.75rem,5vw,4.75rem)] font-bold leading-[1.03] tracking-[-0.04em] text-[#080808]"
+              className="font-display text-[clamp(2.25rem,5vw,4.75rem)] font-bold leading-[1.03] tracking-[-0.04em] text-[#080808]"
               segments={[
                 { text: 'Why', className: 'text-[#244B59]' },
                 { text: 'Nimble', className: 'text-[#080808]' },
@@ -69,7 +69,7 @@ export const WhyNimbleSection: React.FC = () => {
             />
 
             <EditorialReveal delay={0.12}>
-              <p className="mt-5 max-w-[28ch] font-display text-[clamp(1.75rem,2.85vw,2.65rem)] font-bold leading-[1.08] tracking-[-0.035em] text-[#080808]">
+              <p className="mt-4 max-w-[28ch] font-display text-[clamp(1.45rem,2.85vw,2.65rem)] font-bold leading-[1.08] tracking-[-0.035em] text-[#080808] sm:mt-5">
                 Built on clarity,{' '}
                 <span className="text-[#080808]/42">discipline,</span>{' '}
                 <span className="text-[#F16A24]">and control.</span>

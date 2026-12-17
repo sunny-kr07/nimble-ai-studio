@@ -138,7 +138,7 @@ export const ApproachSection: React.FC = () => {
           <div className="max-w-3xl">
             <TextReveal
               as="h2"
-              className="font-display text-[clamp(2.75rem,5.2vw,4.95rem)] font-bold leading-[1.03] tracking-[-0.04em] text-white"
+              className="font-display text-[clamp(2.25rem,5.2vw,4.95rem)] font-bold leading-[1.03] tracking-[-0.04em] text-white"
               segments={[
                 { text: 'Our', className: 'text-[#F5F5F2]/42' },
                 { text: 'Approach', className: 'text-white' },
@@ -146,7 +146,7 @@ export const ApproachSection: React.FC = () => {
             />
           </div>
           <EditorialReveal delay={0.14} className="max-w-xl">
-            <p className="font-display text-[clamp(1.8rem,2.9vw,2.75rem)] font-bold leading-[1.08] tracking-[-0.035em] text-white">
+            <p className="font-display text-[clamp(1.45rem,2.9vw,2.75rem)] font-bold leading-[1.08] tracking-[-0.035em] text-white">
               Four stages built for{' '}
               <span className="text-[#F16A24]">durable</span>{' '}
               <span className="text-[#F5F5F2]/45">execution.</span>
@@ -158,7 +158,7 @@ export const ApproachSection: React.FC = () => {
         </div>
 
         {/* Horizontal 4-Stage Sequential Process Timeline */}
-        <div className="mt-10 lg:mt-11">
+        <div className="mt-8 sm:mt-10 lg:mt-11">
           {/* Connecting Timeline Track & Nodes */}
           <div className="relative mb-6 hidden items-center justify-between px-4 sm:flex">
             <div className="absolute inset-x-7 top-1/2 h-[2px] -translate-y-1/2 overflow-hidden bg-white/12">
@@ -198,7 +198,7 @@ export const ApproachSection: React.FC = () => {
           <div
             role="tablist"
             aria-label="Engineering approach stages"
-            className="grid grid-cols-2 gap-3 sm:grid-cols-4"
+            className="grid grid-cols-2 gap-2.5 sm:grid-cols-4 sm:gap-3"
           >
             {APPROACH_STAGES.map((stage, idx) => {
               const isActive = idx === activeIndex;
@@ -226,7 +226,7 @@ export const ApproachSection: React.FC = () => {
                       selectStage((idx - 1 + APPROACH_STAGES.length) % APPROACH_STAGES.length);
                     }
                   }}
-                  className={`group rounded-2xl border p-5 text-left transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24] ${
+                  className={`group rounded-2xl border p-3.5 text-left transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24] sm:p-5 ${
                     isActive
                       ? 'border-[#F16A24]/70 bg-[#244B59]/45'
                       : 'border-white/[0.06] bg-white/[0.03] hover:border-white/[0.12] hover:bg-white/[0.06]'
@@ -239,7 +239,7 @@ export const ApproachSection: React.FC = () => {
                   >
                     {stage.step}
                   </span>
-                  <div className="mt-2.5 font-display text-xl font-bold text-white">
+                  <div className="mt-2 font-display text-lg font-bold text-white sm:mt-2.5 sm:text-xl">
                     {stage.title}
                   </div>
                   <div className="mt-1 text-xs leading-snug text-[#F5F5F2]/60">
@@ -252,7 +252,7 @@ export const ApproachSection: React.FC = () => {
         </div>
 
         {/* Active Stage Specification Panel */}
-        <div className="mt-6 rounded-3xl border border-white/[0.06] bg-white/[0.035] p-7 backdrop-blur-xl sm:p-10">
+        <div className="mt-5 rounded-3xl border border-white/[0.06] bg-white/[0.035] p-5 backdrop-blur-xl sm:mt-6 sm:p-10">
           <AnimatePresence mode="wait">
             <motion.div
               key={currentStage.step}
@@ -260,20 +260,20 @@ export const ApproachSection: React.FC = () => {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -12 }}
               transition={{ duration: 0.26 }}
-              className="grid gap-8 lg:grid-cols-12 lg:items-center"
+              className="grid gap-6 lg:grid-cols-12 lg:items-center lg:gap-8"
             >
               <div className="lg:col-span-7">
                 <div className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#F16A24]">
                   Stage {currentStage.step} — {currentStage.title}
                 </div>
-                <h3 className="mt-3 font-display text-3xl font-bold tracking-[-0.03em] text-white sm:text-[2.45rem] sm:leading-[1.08]">
+                <h3 className="mt-2.5 font-display text-2xl font-bold tracking-[-0.03em] text-white sm:mt-3 sm:text-[2.45rem] sm:leading-[1.08]">
                   {currentStage.subtitle}
                 </h3>
-                <p className="mt-3 max-w-[56ch] text-base leading-relaxed text-[#F5F5F2]/78">
+                <p className="mt-3 max-w-[56ch] text-sm leading-relaxed text-[#F5F5F2]/78 sm:text-base">
                   {currentStage.description}
                 </p>
 
-                <div className="mt-6 border-l-2 border-[#F16A24] pl-4">
+                <div className="mt-5 border-l-2 border-[#F16A24] pl-4 sm:mt-6">
                   <p className="text-xs leading-relaxed text-[#F5F5F2]/85 sm:text-sm">
                     <span className="font-semibold text-white">Guiding Principle: </span>
                     {currentStage.principle}
@@ -282,7 +282,7 @@ export const ApproachSection: React.FC = () => {
               </div>
 
               <div className="lg:col-span-5">
-                <div className="rounded-2xl border border-white/[0.06] bg-[#080808]/80 p-6">
+                <div className="rounded-2xl border border-white/[0.06] bg-[#080808]/80 p-5 sm:p-6">
                   <div className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#F5F5F2]/55">
                     Stage Artifacts &amp; Outcomes
                   </div>
@@ -299,10 +299,10 @@ export const ApproachSection: React.FC = () => {
             </motion.div>
           </AnimatePresence>
 
-          <div className="mt-7 flex flex-wrap items-center justify-between gap-4 border-t border-white/[0.06] pt-5">
+          <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-white/[0.06] pt-4 sm:mt-7 sm:pt-5">
             <Link
               to="/approach"
-              className="inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[#F16A24] transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24]"
+              className="inline-flex min-h-[44px] items-center gap-1.5 py-2 font-mono text-[11px] font-semibold uppercase tracking-wider text-[#F16A24] transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24]"
             >
               <span>Full Engineering Process</span>
               <ArrowRight className="h-3.5 w-3.5" />
@@ -315,7 +315,7 @@ export const ApproachSection: React.FC = () => {
                   selectStage((activeIndex - 1 + APPROACH_STAGES.length) % APPROACH_STAGES.length)
                 }
                 aria-label="Previous approach stage"
-                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/[0.08] bg-white/[0.04] text-white transition-colors hover:border-[#F16A24] hover:text-[#F16A24] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24]"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/[0.08] bg-white/[0.04] text-white transition-colors hover:border-[#F16A24] hover:text-[#F16A24] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24] sm:h-9 sm:w-9"
               >
                 <ArrowLeft className="h-3.5 w-3.5" />
               </button>
@@ -326,7 +326,7 @@ export const ApproachSection: React.FC = () => {
                 type="button"
                 onClick={() => selectStage((activeIndex + 1) % APPROACH_STAGES.length)}
                 aria-label="Next approach stage"
-                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/[0.08] bg-white/[0.04] text-white transition-colors hover:border-[#F16A24] hover:text-[#F16A24] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24]"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/[0.08] bg-white/[0.04] text-white transition-colors hover:border-[#F16A24] hover:text-[#F16A24] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F16A24] sm:h-9 sm:w-9"
               >
                 <ArrowRight className="h-3.5 w-3.5" />
               </button>
