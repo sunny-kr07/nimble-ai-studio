@@ -60,16 +60,16 @@ const SolutionGlassCardBody: React.FC<CardBodyProps> = ({
           ? 'inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 28px 64px -18px rgba(8, 8, 8, 0.5)'
           : 'inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 16px 40px -14px rgba(8, 8, 8, 0.34)',
       }}
-      className={`group relative flex h-full flex-col justify-between overflow-hidden rounded-[1.75rem] border p-2.5 text-[#F5F5F2] backdrop-blur-xl transition-[border-color,box-shadow] duration-300 will-change-transform ${
+      className={`group relative flex flex-col justify-between overflow-hidden rounded-[1.5rem] border p-2.5 text-[#F5F5F2] backdrop-blur-xl transition-[border-color,box-shadow] duration-300 will-change-transform sm:rounded-[1.75rem] ${
         index === 0 && !isCompact ? '!mt-0' : ''
       } ${
-        isCompact ? 'sm:p-2.5' : 'sm:p-3 lg:sticky'
+        isCompact ? 'h-full sm:p-2.5' : 'sm:p-3 lg:sticky'
       } ${isFocused ? 'border-white/[0.08]' : 'border-white/[0.05] hover:border-white/[0.12]'}`}
     >
       {/* Top Editorial Copy Zone */}
       <div
         className={`flex flex-1 flex-col justify-between ${
-          isCompact ? 'px-4 pb-4 pt-4' : 'px-5 pb-6 pt-5 sm:px-7 sm:pb-7 sm:pt-6'
+          isCompact ? 'px-4 pb-4 pt-4' : 'px-4 pb-4 pt-4 sm:px-7 sm:pb-7 sm:pt-6'
         }`}
       >
         <div>
@@ -108,10 +108,10 @@ const SolutionGlassCardBody: React.FC<CardBodyProps> = ({
         >
           <div
             className={
-              isCompact ? 'grid grid-cols-2 gap-3' : 'grid grid-cols-2 gap-4 sm:grid-cols-3'
+              isCompact ? 'grid grid-cols-2 gap-3' : 'grid grid-cols-2 gap-3.5 sm:grid-cols-3 sm:gap-4'
             }
           >
-            <div className="min-w-0">
+            <div className={isCompact ? 'min-w-0' : 'col-span-2 min-w-0 sm:col-span-1'}>
               <div className="text-[10px] font-mono uppercase tracking-wider text-[#F5F5F2]/45">
                 Core Engine
               </div>
@@ -143,8 +143,8 @@ const SolutionGlassCardBody: React.FC<CardBodyProps> = ({
 
       {/* Bottom Recessed Outcome Module with Single Clear Action */}
       <div
-        className={`relative overflow-hidden rounded-[1.25rem] border border-white/[0.06] bg-white/[0.035] text-white ${
-          isCompact ? 'p-4' : 'p-5 sm:p-6'
+        className={`relative overflow-hidden rounded-[1.15rem] border border-white/[0.06] bg-white/[0.035] text-white sm:rounded-[1.25rem] ${
+          isCompact ? 'p-4' : 'p-4 sm:p-6'
         }`}
       >
         <div className="flex items-center justify-between gap-3">
@@ -159,8 +159,10 @@ const SolutionGlassCardBody: React.FC<CardBodyProps> = ({
         </div>
 
         <div
-          className={`mt-4 flex gap-4 ${
-            isCompact ? 'flex-col items-stretch' : 'flex-wrap items-end justify-between'
+          className={`mt-3.5 flex gap-3.5 sm:mt-4 sm:gap-4 ${
+            isCompact
+              ? 'flex-col items-stretch'
+              : 'flex-col items-stretch sm:flex-row sm:items-end sm:justify-between'
           }`}
         >
           <div className="min-w-0 flex-1">

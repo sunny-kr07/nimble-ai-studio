@@ -90,7 +90,7 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
       className="relative scroll-mt-20 border-t border-[#080808]/8 bg-[#F5F5F2] py-20 sm:py-28 lg:py-32 lg:snap-start"
     >
       <div className="mx-auto w-full max-w-7xl px-5 sm:px-8">
-        <div className="grid gap-10 lg:grid-cols-12 lg:items-start lg:gap-12">
+        <div className="grid items-start gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Sticky Storytelling Heading Column */}
           <div className="lg:sticky lg:top-28 lg:col-span-5 [transform:translate3d(0,0,0)]">
             <TextReveal
@@ -168,7 +168,7 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
           </div>
 
           {/* Right Sticky Stacking Architectural Service Cards */}
-          <div ref={stackRef} className="relative space-y-8 lg:col-span-7 lg:space-y-14 lg:pb-12">
+          <div ref={stackRef} className="relative space-y-5 sm:space-y-6 lg:col-span-7 lg:space-y-14 lg:pb-12">
             {SOLUTION_CAPABILITIES.map((cap, idx) => (
               <React.Fragment key={cap.id}>
                 <div
