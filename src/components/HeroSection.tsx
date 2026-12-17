@@ -124,23 +124,29 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
               </div>
 
               <motion.div
-                style={{
-                  mixBlendMode: 'multiply',
-                  WebkitMaskImage:
-                    'radial-gradient(ellipse 72% 72% at 50% 50%, #000 50%, rgba(0,0,0,0.6) 72%, transparent 95%)',
-                  maskImage:
-                    'radial-gradient(ellipse 72% 72% at 50% 50%, #000 50%, rgba(0,0,0,0.6) 72%, transparent 95%)',
-                  ...(prefersReducedMotion
-                    ? {}
-                    : { opacity: visualOpacity, scale: visualScale }),
-                }}
+                style={
+                  prefersReducedMotion
+                    ? undefined
+                    : { opacity: visualOpacity, scale: visualScale }
+                }
                 className="relative h-[205px] w-[205px] min-[375px]:h-[235px] min-[375px]:w-[235px] sm:h-[310px] sm:w-[310px]"
               >
-                <NimbleContinuumVideo
-                  mode="contained"
-                  src="/assets/newvis.mp4"
-                  className="h-full w-full"
-                />
+                <div
+                  style={{
+                    mixBlendMode: 'multiply',
+                    WebkitMaskImage:
+                      'radial-gradient(circle at 50% 50%, #000 38%, rgba(0,0,0,0.82) 54%, rgba(0,0,0,0.38) 70%, rgba(0,0,0,0.1) 82%, transparent 94%)',
+                    maskImage:
+                      'radial-gradient(circle at 50% 50%, #000 38%, rgba(0,0,0,0.82) 54%, rgba(0,0,0,0.38) 70%, rgba(0,0,0,0.1) 82%, transparent 94%)',
+                  }}
+                  className="h-full w-full bg-transparent"
+                >
+                  <NimbleContinuumVideo
+                    mode="contained"
+                    src="/assets/newvis.mp4"
+                    className="h-full w-full"
+                  />
+                </div>
               </motion.div>
             </div>
 
