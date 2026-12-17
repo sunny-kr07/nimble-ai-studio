@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --page-bg: #F5F5F2;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    background-color: var(--page-bg);
+    color: #080808;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    transition: background-color 220ms ease;
+  }
+
+  @media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+    html.snap-home {
+      scroll-snap-type: y proximity;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+      scroll-snap-type: none !important;
+    }
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.03em;
+  }
+}
