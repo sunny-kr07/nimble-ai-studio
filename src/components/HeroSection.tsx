@@ -188,24 +188,24 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
           </div>
 
           {/* Mobile / Tablet Video Stage (< lg) */}
-          <div className="pointer-events-none relative bg-[#F5F5F2] lg:hidden">
+          <div className="pointer-events-none relative mt-1 select-none bg-[#F5F5F2] lg:hidden">
             {/* Soft Mobile Studio Contact Shadow */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute bottom-2 left-1/2 h-11 w-[74%] max-w-[300px] -translate-x-1/2"
+              className="pointer-events-none absolute bottom-1 left-1/2 h-10 w-[64%] max-w-[240px] -translate-x-1/2"
             >
               <div
                 className="absolute inset-0 rounded-full blur-xl"
                 style={{
                   background:
-                    'radial-gradient(ellipse 68% 60% at 50% 50%, rgba(36, 75, 89, 0.24) 0%, rgba(8, 8, 8, 0.12) 48%, transparent 78%)',
+                    'radial-gradient(ellipse 68% 60% at 50% 50%, rgba(36, 75, 89, 0.22) 0%, rgba(8, 8, 8, 0.1) 48%, transparent 78%)',
                 }}
               />
               <div
-                className="absolute inset-x-10 inset-y-2.5 rounded-full blur-md"
+                className="absolute inset-x-10 inset-y-2 rounded-full blur-md"
                 style={{
                   background:
-                    'radial-gradient(ellipse 60% 58% at 50% 50%, rgba(8, 8, 8, 0.34) 0%, rgba(8, 8, 8, 0.12) 52%, transparent 80%)',
+                    'radial-gradient(ellipse 60% 58% at 50% 50%, rgba(8, 8, 8, 0.3) 0%, rgba(8, 8, 8, 0.1) 52%, transparent 80%)',
                 }}
               />
             </div>
@@ -214,14 +214,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
               style={{
                 mixBlendMode: 'multiply',
                 WebkitMaskImage:
-                  'radial-gradient(ellipse 72% 70% at 50% 50%, #000 56%, transparent 96%)',
+                  'radial-gradient(ellipse 64% 66% at 50% 50%, #000 50%, transparent 90%)',
                 maskImage:
-                  'radial-gradient(ellipse 72% 70% at 50% 50%, #000 56%, transparent 96%)',
+                  'radial-gradient(ellipse 64% 66% at 50% 50%, #000 50%, transparent 90%)',
                 ...(prefersReducedMotion
                   ? {}
                   : { opacity: visualOpacity, scale: visualScale }),
               }}
-              className="relative mx-auto h-[215px] w-full pb-2 sm:h-[385px] sm:pb-6"
+              className="relative mx-auto h-[195px] w-[280px] sm:h-[320px] sm:w-[440px]"
             >
               <NimbleContinuumVideo
                 mode="contained"

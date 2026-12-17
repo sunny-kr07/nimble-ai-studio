@@ -120,8 +120,13 @@ export const NimbleContinuumVideo: React.FC<NimbleContinuumVideoProps> = ({
             src={src}
             muted
             playsInline
+            controls={false}
+            disablePictureInPicture
+            disableRemotePlayback
+            controlsList="nodownload noplaybackrate nofullscreen"
+            tabIndex={-1}
+            aria-hidden="true"
             preload="metadata"
-            aria-label="Nimble Continuum 3D Sculpture"
             style={
               isCenteredCard
                 ? {
@@ -131,11 +136,11 @@ export const NimbleContinuumVideo: React.FC<NimbleContinuumVideoProps> = ({
                   }
                 : videoFilterStyle
             }
-            className={
+            className={`pointer-events-none select-none ${
               isCenteredCard
                 ? 'h-full w-full object-contain'
                 : 'h-auto w-full max-w-[520px] object-contain'
-            }
+            }`}
           />
         )}
       </div>
@@ -186,16 +191,21 @@ export const NimbleContinuumVideo: React.FC<NimbleContinuumVideoProps> = ({
           loop
           muted
           playsInline
+          controls={false}
+          disablePictureInPicture
+          disableRemotePlayback
+          controlsList="nodownload noplaybackrate nofullscreen"
+          tabIndex={-1}
+          aria-hidden="true"
           preload="auto"
-          aria-label="Nimble Continuum Animated 3D Sculpture"
           style={videoInlineStyle}
-          className={
+          className={`pointer-events-none select-none ${
             mode === 'fullbleed'
               ? 'h-full w-full object-cover object-[83%_48%]'
               : isCenteredCard
                 ? 'h-full w-full object-contain'
-                : 'h-full w-full object-cover object-[86%_48%]'
-          }
+                : 'h-full w-full object-cover object-[72%_50%]'
+          }`}
         />
       </motion.div>
     </div>
