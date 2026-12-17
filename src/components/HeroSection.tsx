@@ -108,7 +108,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
         <div className="grid items-center gap-8 lg:grid-cols-12">
           {/* Left Editorial Column (Reserved for Headline, Copy & CTAs) */}
           <div className="lg:col-span-7">
-            <div className="flex items-center justify-between gap-3 lg:block">
+            <div className="flex items-center justify-between gap-2 sm:gap-4 lg:block">
               <div className="min-w-0 flex-1">
                 <motion.div
                   initial={prefersReducedMotion ? false : { opacity: 0, y: 10 }}
@@ -121,7 +121,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
                   </span>
                 </motion.div>
 
-                <h1 className="font-display text-[clamp(1.68rem,7.2vw,3.4rem)] font-bold leading-[1.02] tracking-[-0.045em] text-[#080808] lg:text-[clamp(2.2rem,5.7vw,5.75rem)]">
+                <h1 className="font-display text-[clamp(1.65rem,7.1vw,3.4rem)] font-bold leading-[1.02] tracking-[-0.045em] text-[#080808] lg:text-[clamp(2.2rem,5.7vw,5.75rem)]">
                   <TextReveal as="span" immediate delay={0.04} className="block text-[#080808]">
                     Building
                   </TextReveal>
@@ -171,14 +171,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigateSection }) =
                   style={{
                     mixBlendMode: 'multiply',
                     WebkitMaskImage:
-                      'radial-gradient(ellipse 66% 68% at 50% 50%, #000 52%, transparent 92%)',
+                      'radial-gradient(ellipse 74% 74% at 50% 50%, #000 58%, rgba(0,0,0,0.7) 78%, transparent 98%)',
                     maskImage:
-                      'radial-gradient(ellipse 66% 68% at 50% 50%, #000 52%, transparent 92%)',
+                      'radial-gradient(ellipse 74% 74% at 50% 50%, #000 58%, rgba(0,0,0,0.7) 78%, transparent 98%)',
                     ...(prefersReducedMotion
                       ? {}
                       : { opacity: visualOpacity, scale: visualScale }),
                   }}
-                  className="relative h-[126px] w-[126px] sm:h-[210px] sm:w-[210px]"
+                  className="relative h-[124px] w-[124px] min-[375px]:h-[154px] min-[375px]:w-[154px] sm:h-[225px] sm:w-[225px]"
                 >
                   <NimbleContinuumVideo
                     mode="contained"
